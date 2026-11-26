@@ -248,6 +248,19 @@ window.PROJECTS = [
     url: "https://jurgenw81.github.io/bullsvsbears/",
     coords: [0.25, -0.55],
   },
+  {
+    id: "agentui",
+    name: "AgentUI",
+    kind: "Agent Platform",
+    year: 2026,
+    blurb:
+      "A local web app for building teams of AI agents and orchestrating them — on the Claude, ChatGPT and Gemini subscriptions you already pay for.",
+    summary:
+      "Give every agent a role, a model and its tools, then wire them together on a visual canvas — parallel branches, routers, review loops that repeat until a reviewer signs off, and approval checkpoints — or hand a whole brief to a lead agent that splits it up and delegates to its team in parallel. Runs stream live, step by step; agents reach thousands of services through MCP tool servers; and every risky action passes through its own safety rule, so a run can finish fully autonomously without going off the rails. Claude, ChatGPT and Gemini subscriptions, local Ollama models and API keys all mix freely in one workflow.",
+    tags: ["ai", "python", "web", "tooling"],
+    url: "https://github.com/Jurgenw81/AgentUI",
+    coords: [-0.45, 0.3],
+  },
 ];
 
 // Tag -> color hue (degrees, oklch). Drives node halo.
